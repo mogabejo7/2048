@@ -33,7 +33,7 @@ A modern and responsive implementation of the classic 2048 game built with Next.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/0xdkcvd/2048.git
+   git clone https://github.com/mogabejo7/2048.git
    cd 2048
    ```
 
